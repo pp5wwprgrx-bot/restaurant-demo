@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spice Garden Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #111;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: #000;
+            position: sticky;
+            top: 0;
+        }
+
+        nav h2 {
+            margin: 0;
+            color: #e67e22;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        header {
+            height: 90vh;
+            background: url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9') no-repeat center;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero {
+            background: rgba(0,0,0,0.7);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: #e67e22;
+            padding: 12px 25px;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #cf711f;
+        }
+
+        section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #e67e22;
+            margin-bottom: 30px;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 25px;
+            width: 260px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .price {
+            color: #e67e22;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+       footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Spice Garden</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <div class="hero">
+        <h1>Authentic Flavours</h1>
+        <p>Experience premium dining in the heart of the city</p>
+        <button class="btn" onclick="alert('Call us at +971-XXXXXXXX')">Book a Table</button>
+    </div>
+</header>
+
+<section>
+    <h2>Popular Dishes</h2>
+    <div class="menu">
+        <div class="card">
+            <h3>Chicken Biryani</h3>
+            <p>Fragrant rice cooked with spices and tender chicken.</p>
+            <div class="price">AED 25</div>
+        </div>
+
+        <div class="card">
+            <h3>Mixed Grill</h3>
+            <p>Perfectly grilled meat served with garlic sauce.</p>
+            <div class="price">AED 45</div>
+        </div>
+
+        <div class="card">
+            <h3>Fresh Juices</h3>
+            <p>Refreshing natural juices made daily.</p>
+            <div class="price">AED 12</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+    <p>📍 muhaisinah2, UAE</p>
+    <p>📞 +971-564600842</p>
+</section>
+
+<section>
+    <h2>Customer Reviews</h2>
+    <div class="menu">
+        <div class="card">
+            <p>"Amazing food and excellent service!"</p>
+            <div class="price">★★★★★</div>
+        </div>
+
+        <div class="card">
+            <p>"Best biryani in town. Highly recommended."</p>
+            <div class="price">★★★★★</div>
+        </div>
+
+        <div class="card">
+            <p>"Great atmosphere and fast delivery."</p>
+            <div class="price">★★★★☆</div>
+        </div>
+    </div>
+</section>
+<section>
+    <h2>Gallery</h2>
+    <div class="menu">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" width="100%" style="border-radius:8px;">
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" width="100%" style="border-radius:8px;">
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468" width="100%" style="border-radius:8px;">
+        </div>
+    </div>
+</section>
+<footer>
+    © 2026 Spice Garden Restaurant | Designed by Shafi Digital Solutions
+</footer>
+
+</body>
+</html>
+
